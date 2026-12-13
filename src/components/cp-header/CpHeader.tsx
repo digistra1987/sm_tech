@@ -20,7 +20,7 @@ export default function CpHeader() {
               <a
                 className="nav-link"
                 href={item.href}
-                onClick={(e) => handleNavClick(e, item.href)}
+                // onClick={(e) => handleNavClick(e, item.href)}
               >
                 {item.label}
               </a>

@@ -136,18 +136,18 @@ const CpFooter = () => {
                 <span>
                   {footerData.contactInfoData.phone.label}
                 </span>
-
-                {footerData.contactInfoData.phone.value.map(
-                  (phone, index) => (
-                    <a
-                      href={`tel:${phone.replace(/\s/g, '')}`}
-                      key={index}
-                    >
-                      {phone}
-                    </a>
-                  )
-                )}
-
+                <div className="contact-value">
+                  {footerData.contactInfoData.phone.value.map(
+                    (phone, index) => (
+                      <a
+                        href={`tel:${phone.replace(/\s/g, '')}`}
+                        key={index}
+                      >
+                        {phone}
+                      </a>
+                    )
+                  )}
+                </div>
               </div>
 
             </div>
@@ -170,16 +170,12 @@ const CpFooter = () => {
                   {footerData.contactInfoData.email.label}
                 </span>
                 <div className="contact-value">
-                  {footerData.contactInfoData.email.value.map(
-                    (email:string, index: number) => (
-                      <a
-                        href={`mailto:${footerData.contactInfoData.email.value}`}
-                        className="contact-link" key={index}
-                      >
-                        {email}
-                      </a>
-                    )
-                  )}
+                  <a
+                    href={`mailto:${footerData.contactInfoData.email.value}`}
+                    className="contact-link"
+                  >
+                    {footerData.contactInfoData.email.value}
+                  </a>
                 </div>
               </div>
             </div>
